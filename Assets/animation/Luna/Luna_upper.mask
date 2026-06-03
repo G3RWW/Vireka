@@ -1,0 +1,1061 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Luna_upper
+  m_Mask: 01000000010000000000000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: antakiai
+    m_Weight: 0
+  - m_Path: arrow
+    m_Weight: 0
+  - m_Path: arrow/arrow fins
+    m_Weight: 0
+  - m_Path: arrow/holotip
+    m_Weight: 0
+  - m_Path: arrow.001
+    m_Weight: 0
+  - m_Path: Belt
+    m_Weight: 0
+  - m_Path: Belts from belt
+    m_Weight: 0
+  - m_Path: body
+    m_Weight: 0
+  - m_Path: boot_L
+    m_Weight: 0
+  - m_Path: boot_R
+    m_Weight: 0
+  - m_Path: boot_rib_L
+    m_Weight: 0
+  - m_Path: boot_rib_R
+    m_Weight: 0
+  - m_Path: bowframe
+    m_Weight: 0
+  - m_Path: Coat.001
+    m_Weight: 0
+  - m_Path: coat_belts
+    m_Weight: 0
+  - m_Path: coat_belts.001
+    m_Weight: 0
+  - m_Path: coat_belts.002
+    m_Weight: 0
+  - m_Path: coat_belts.003
+    m_Weight: 0
+  - m_Path: coat_belts.004
+    m_Weight: 0
+  - m_Path: coat_belts.005
+    m_Weight: 0
+  - m_Path: corset
+    m_Weight: 0
+  - m_Path: Cube
+    m_Weight: 0
+  - m_Path: Ears
+    m_Weight: 0
+  - m_Path: eyelashes
+    m_Weight: 0
+  - m_Path: eyes
+    m_Weight: 0
+  - m_Path: Kelnes
+    m_Weight: 0
+  - m_Path: L-pirstine
+    m_Weight: 0
+  - m_Path: Luna_rig
+    m_Weight: 0
+  - m_Path: Luna_rig/DEF-Properties
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-hand_ik.parent.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-hand_ik.parent.L/hand_ik.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-hand_ik.parent.L/hand_ik.L/Slot.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-hand_ik.parent.L/hand_ik.L/Slot.L/MCH_Slot.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-hand_ik.parent.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-hand_ik.parent.R/hand_ik.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-hand_ik.parent.R/hand_ik.R/Slot.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-hand_ik.parent.R/hand_ik.R/Slot.R/MCH_Slot.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/chest
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/chest/Back_bow_slot
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/chest/Back_bow_slot/MCH_Back_bow_slot
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.L/CoatBelt.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.L/CoatBelt.L.001/CoatBelt.L.002
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.L/CoatBelt.L.001/CoatBelt.L.002/CoatBelt.L.003
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.L/CoatBelt.L.001/CoatBelt.L.002/CoatBelt.L.003/CoatBelt.L.004
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.L/CoatBelt.L.001/CoatBelt.L.002/CoatBelt.L.003/CoatBelt.L.004/CoatBelt.L.005
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.L/CoatBelt.L.001/CoatBelt.L.002/CoatBelt.L.003/CoatBelt.L.004/CoatBelt.L.005/CoatBelt.L.006
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.R/CoatBelt.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.R/CoatBelt.R.001/CoatBelt.R.002
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.R/CoatBelt.R.001/CoatBelt.R.002/CoatBelt.R.003
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.R/CoatBelt.R.001/CoatBelt.R.002/CoatBelt.R.003/CoatBelt.R.004
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.R/CoatBelt.R.001/CoatBelt.R.002/CoatBelt.R.003/CoatBelt.R.004/CoatBelt.R.005
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/CoatBelt.R/CoatBelt.R.001/CoatBelt.R.002/CoatBelt.R.003/CoatBelt.R.004/CoatBelt.R.005/CoatBelt.R.006
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirt05.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirt05.001/DEF_coat_skirt05
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtA05.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtA05.L.001/DEF_coat_skirtA05.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtA05.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtA05.R.001/DEF_coat_skirtA05.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtB05.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtB05.L.001/DEF_coat_skirtB05.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtB05.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtB05.R.001/DEF_coat_skirtB05.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtC05.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtC05.L.001/DEF_coat_skirtC05.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtC05.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtC05.R.001/DEF_coat_skirtC05.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtD05.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtD05.L.001/DEF_coat_skirtD05.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtD05.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtD05.R.001/DEF_coat_skirtD05.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtE05.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtE05.L.001/DEF_coat_skirtE05.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtE05.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/DEF-coat_skirt_control.004/MCH_coat_skirtE05.R.001/DEF_coat_skirtE05.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirt04.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirt04.001/DEF_coat_skirt04
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtA04.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtA04.L.001/DEF_coat_skirtA04.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtA04.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtA04.R.001/DEF_coat_skirtA04.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtB04.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtB04.L.001/DEF_coat_skirtB04.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtB04.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtB04.R.001/DEF_coat_skirtB04.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtC04.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtC04.L.001/DEF_coat_skirtC04.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtC04.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtC04.R.001/DEF_coat_skirtC04.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtD04.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtD04.L.001/DEF_coat_skirtD04.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtD04.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtD04.R.001/DEF_coat_skirtD04.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtE04.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtE04.L.001/DEF_coat_skirtE04.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtE04.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/DEF-coat_skirt_control.003/MCH_coat_skirtE04.R.001/DEF_coat_skirtE04.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirt03.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirt03.001/DEF_coat_skirt03
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtA03.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtA03.L.001/DEF_coat_skirtA03.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtA03.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtA03.R.001/DEF_coat_skirtA03.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtB03.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtB03.L.001/DEF_coat_skirtB03.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtB03.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtB03.R.001/DEF_coat_skirtB03.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtC03.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtC03.L.001/DEF_coat_skirtC03.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtC03.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtC03.R.001/DEF_coat_skirtC03.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtD03.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtD03.L.001/DEF_coat_skirtD03.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtD03.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtD03.R.001/DEF_coat_skirtD03.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtE03.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtE03.L.001/DEF_coat_skirtE03.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtE03.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/DEF-coat_skirt_control.002/MCH_coat_skirtE03.R.001/DEF_coat_skirtE03.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirt02.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirt02.001/DEF_coat_skirt02
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtA02.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtA02.L.001/DEF_coat_skirtA02.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtA02.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtA02.R.001/DEF_coat_skirtA02.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtB02.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtB02.L.001/DEF_coat_skirtB02.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtB02.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtB02.R.001/DEF_coat_skirtB02.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtC02.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtC02.L.001/DEF_coat_skirtC02.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtC02.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtC02.R.001/DEF_coat_skirtC02.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtD02.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtD02.L.001/DEF_coat_skirtD02.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtD02.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtD02.R.001/DEF_coat_skirtD02.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtE02.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtE02.L.001/DEF_coat_skirtE02.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtE02.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/DEF-coat_skirt_control.001/MCH_coat_skirtE02.R.001/DEF_coat_skirtE02.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirt01.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirt01.001/DEF_coat_skirt01
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtA01.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtA01.L.001/DEF_coat_skirtA01.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtA01.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtA01.R.001/DEF_coat_skirtA01.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtB01.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtB01.L.001/DEF_coat_skirtB01.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtB01.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtB01.R.001/DEF_coat_skirtB01.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtC01.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtC01.L.001/DEF_coat_skirtC01.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtC01.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtC01.R.001/DEF_coat_skirtC01.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtD01.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtD01.L.001/DEF_coat_skirtD01.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtD01.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtD01.R.001/DEF_coat_skirtD01.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtE01.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtE01.L.001/DEF_coat_skirtE01.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtE01.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/DEF-coat_skirt_control/MCH_coat_skirtE01.R.001/DEF_coat_skirtE01.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/Katana_case_slot
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/Katana_case_slot/deklas
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/Katana_case_slot/MCH_Katana_case_slot
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/hips/MCH-coat_skirt_control_socket
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail/DEF-tail.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail/DEF-tail.001/DEF-tail.002
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail/DEF-tail.001/DEF-tail.002/DEF-tail.003
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail/DEF-tail.001/DEF-tail.002/DEF-tail.003/DEF-tail.004
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail/DEF-tail.001/DEF-tail.002/DEF-tail.003/DEF-tail.004/DEF-tail.005
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail/DEF-tail.001/DEF-tail.002/DEF-tail.003/DEF-tail.004/DEF-tail.005/DEF-tail.006
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail/DEF-tail.001/DEF-tail.002/DEF-tail.003/DEF-tail.004/DEF-tail.005/DEF-tail.006/DEF-tail.007
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail/DEF-tail.001/DEF-tail.002/DEF-tail.003/DEF-tail.004/DEF-tail.005/DEF-tail.006/DEF-tail.007/DEF-tail.008
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail/DEF-tail.001/DEF-tail.002/DEF-tail.003/DEF-tail.004/DEF-tail.005/DEF-tail.006/DEF-tail.007/DEF-tail.008/DEF-tail.009
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-tail/DEF-tail.001/DEF-tail.002/DEF-tail.003/DEF-tail.004/DEF-tail.005/DEF-tail.006/DEF-tail.007/DEF-tail.008/DEF-tail.009/DEF-tail.010
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L/DEF-thigh.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L/DEF-thigh.L.001/DEF-shin.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L/DEF-thigh.L.001/DEF-shin.L/DEF-shin.L.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L/DEF-thigh.L.001/DEF-shin.L/DEF-shin.L.001/DEF-foot.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.L/DEF-thigh.L.001/DEF-shin.L/DEF-shin.L.001/DEF-foot.L/DEF-toe.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R/DEF-thigh.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R/DEF-thigh.R.001/DEF-shin.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R/DEF-thigh.R.001/DEF-shin.R/DEF-shin.R.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R/DEF-thigh.R.001/DEF-shin.R/DEF-shin.R.001/DEF-foot.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/DEF-thigh.R/DEF-thigh.R.001/DEF-shin.R/DEF-shin.R.001/DEF-foot.R/DEF-toe.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/MCH-thigh_parent.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/MCH-thigh_parent.L/MCH-thigh_ik_swing.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/MCH-thigh_parent.L/MCH-thigh_ik_swing.L/thigh_ik.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/MCH-thigh_parent.L/MCH-thigh_ik_swing.L/thigh_ik.L/Arrow_Quiver_slot
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/MCH-thigh_parent.L/MCH-thigh_ik_swing.L/thigh_ik.L/Arrow_Quiver_slot/MCH_Arrow_Quiver_slot
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/MCH-thigh_parent.L/MCH-thigh_ik_swing.L/thigh_ik.L/Arrow_Quiver_slot.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/MCH-thigh_parent.L/MCH-thigh_ik_swing.L/thigh_ik.L/Arrow_Quiver_slot.001/MCH_Arrow_Quiver_slot.001
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/MCH-thigh_parent.L/MCH-thigh_ik_swing.L/thigh_ik.L/Quiver_slot
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/MCH-thigh_parent.L/MCH-thigh_ik_swing.L/thigh_ik.L/Quiver_slot/MCH_Quiver_slot
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/MCH-thigh_parent.L/MCH-thigh_ik_swing.L/thigh_ik.L/Quiver_slot/Quiver
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/ORG-pelvis.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/ORG-pelvis.L/DEF-pelvis.L
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/ORG-pelvis.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.001/spine_fk.001/MCH-spine/spine_fk/tweak_spine/ORG-spine/ORG-pelvis.R/DEF-pelvis.R
+    m_Weight: 0
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/Ear.L.003
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/Ear.L.003/Ear.L.004
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/Ear.L.003/Ear.L.004/Ear.L.005
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/Ear.R.003
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/Ear.R.003/Ear.R.004
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/Ear.R.003/Ear.R.004/Ear.R.005
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.001/hair.002
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.001/hair.002/hair.003
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.001/hair.002/hair.003/hair.004
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.001/hair.002/hair.003/hair.004/hair.005
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.001/hair.002/hair.003/hair.004/hair.005/hair.006
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.008
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.008/hair.009
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.008/hair.009/hair.010
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.008/hair.009/hair.010/hair.011
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.008/hair.009/hair.010/hair.011/hair.014
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.008/hair.009/hair.010/hair.011/hair.014/hair.012
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.008/hair.009/hair.010/hair.011/hair.014/hair.012/hair.013
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.016
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.016/hair.017
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.016/hair.017/hair.018
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.016/hair.017/hair.018/hair.019
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.016/hair.017/hair.018/hair.019/hair.020
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.016/hair.017/hair.018/hair.019/hair.020/hair.021
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.016/hair.017/hair.018/hair.019/hair.020/hair.021/hair.022
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.016/hair.017/hair.018/hair.019/hair.020/hair.021/hair.022/hair.023
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.026
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.026/hair.041
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.026/hair.041/hair.042
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.027
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.027/hair.028
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.027/hair.028/hair.029
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.027/hair.028/hair.029/hair.030
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.027/hair.028/hair.029/hair.030/hair.031
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.027/hair.028/hair.029/hair.030/hair.031/hair.032
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.027/hair.028/hair.029/hair.030/hair.031/hair.032/hair.033
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.027/hair.028/hair.029/hair.030/hair.031/hair.032/hair.033/hair.034
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.035
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.035/hair.036
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.035/hair.036/hair.037
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.035/hair.036/hair.037/hair.038
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.035/hair.036/hair.037/hair.038/hair.039
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.035/hair.036/hair.037/hair.038/hair.039/hair.040
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.044
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.044/hair.045
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.044/hair.045/hair.046
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.044/hair.045/hair.046/hair.047
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.044/hair.045/hair.046/hair.047/hair.048
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.044/hair.045/hair.046/hair.047/hair.048/hair.049
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.044/hair.045/hair.046/hair.047/hair.048/hair.049/hair.050
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.051
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.051/hair.068
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.051/hair.068/hair.076
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.051/hair.068/hair.076/hair.077
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.052
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.052/hair.053
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.052/hair.053/hair.054
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.052/hair.053/hair.054/hair.055
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.052/hair.053/hair.054/hair.055/hair.056
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.052/hair.053/hair.054/hair.055/hair.056/hair.057
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.052/hair.053/hair.054/hair.055/hair.056/hair.057/hair.058
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.059
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.059/hair.063
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.059/hair.063/hair.064
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.059/hair.063/hair.064/hair.065
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.059/hair.063/hair.064/hair.065/hair.066
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.059/hair.063/hair.064/hair.065/hair.066/hair.067
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.060
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.060/hair.061
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.060/hair.061/hair.062
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.069
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.069/hair.070
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.069/hair.070/hair.071
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.069/hair.070/hair.071/hair.072
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.069/hair.070/hair.071/hair.072/hair.073
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.069/hair.070/hair.071/hair.072/hair.073/hair.074
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.069/hair.070/hair.071/hair.072/hair.073/hair.074/hair.075
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.078
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.078/hair.079
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.078/hair.079/hair.080
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.078/hair.079/hair.080/hair.081
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.078/hair.079/hair.080/hair.081/hair.082
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.078/hair.079/hair.080/hair.081/hair.082/hair.083
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.084
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.084/hair.087
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.084/hair.087/hair.088
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.084/hair.087/hair.088/hair.089
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.084/hair.087/hair.088/hair.089/hair.090
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.084/hair.087/hair.088/hair.089/hair.090/hair.091
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.084/hair.087/hair.088/hair.089/hair.090/hair.091/hair.092
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.085
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.085/hair.101
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.085/hair.101/hair.102
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.085/hair.101/hair.102/hair.103
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.085/hair.101/hair.102/hair.103/hair.104
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.086
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.086/hair.105
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.086/hair.105/hair.106
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.086/hair.105/hair.106/hair.107
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.086/hair.105/hair.106/hair.107/hair.108
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.086/hair.105/hair.106/hair.107/hair.108/hair.110
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.086/hair.105/hair.106/hair.107/hair.108/hair.110/hair.111
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.094
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.094/hair.095
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.094/hair.095/hair.096
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.094/hair.095/hair.096/hair.097
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.094/hair.095/hair.096/hair.097/hair.098
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.094/hair.095/hair.096/hair.097/hair.098/hair.099
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.094/hair.095/hair.096/hair.097/hair.098/hair.099/hair.100
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.109
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.109/hair.117
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.109/hair.117/hair.118
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.109/hair.117/hair.118/hair.119
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.112
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.112/hair.120
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.112/hair.120/hair.121
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.112/hair.120/hair.121/hair.122
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.112/hair.120/hair.121/hair.122/hair.123
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.112/hair.120/hair.121/hair.122/hair.123/hair.125
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.112/hair.120/hair.121/hair.122/hair.124
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.113
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.113/hair.126
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.113/hair.126/hair.127
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.113/hair.126/hair.127/hair.128
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.113/hair.126/hair.127/hair.128/hair.129
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.114
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.114/hair.130
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.114/hair.130/hair.131
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.114/hair.130/hair.131/hair.132
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.114/hair.130/hair.131/hair.132/hair.133
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.115
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.115/hair.134
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.115/hair.134/hair.135
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.115/hair.134/hair.135/hair.136
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.115/hair.134/hair.135/hair.136/hair.137
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.115/hair.134/hair.135/hair.136/hair.137/hair.138
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.116
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.116/hair.139
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.116/hair.139/hair.140
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.116/hair.139/hair.140/hair.141
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.116/hair.139/hair.140/hair.141/hair.142
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.116/hair.139/hair.140/hair.141/hair.142/hair.143
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.116/hair.139/hair.140/hair.141/hair.142/hair.143/hair.144
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.145
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.145/hair.146
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.145/hair.146/hair.147
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.145/hair.146/hair.147/hair.148
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.149
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.149/hair.150
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.149/hair.150/hair.151
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.149/hair.150/hair.151/hair.152
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.153
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.153/hair.154
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/MCH-ROT-neck/neck/MCH-ROT-head/head/hair.153/hair.154/hair.155
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-breast.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-breast.L/DEF-breast.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-breast.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-breast.R/DEF-breast.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-shoulder.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-f_index.01.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-f_index.01.L/DEF-f_index.02.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-f_index.01.L/DEF-f_index.02.L/DEF-f_index.03.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-palm.01.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-thumb.01.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-thumb.01.L/DEF-thumb.02.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.01.L/DEF-thumb.01.L/DEF-thumb.02.L/DEF-thumb.03.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.02.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.02.L/DEF-f_middle.01.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.02.L/DEF-f_middle.01.L/DEF-f_middle.02.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.02.L/DEF-f_middle.01.L/DEF-f_middle.02.L/DEF-f_middle.03.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.02.L/DEF-palm.02.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.03.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.03.L/DEF-f_ring.01.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.03.L/DEF-f_ring.01.L/DEF-f_ring.02.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.03.L/DEF-f_ring.01.L/DEF-f_ring.02.L/DEF-f_ring.03.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.03.L/DEF-palm.03.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.04.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.04.L/DEF-f_pinky.01.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.04.L/DEF-f_pinky.01.L/DEF-f_pinky.02.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.04.L/DEF-f_pinky.01.L/DEF-f_pinky.02.L/DEF-f_pinky.03.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/DEF-upper_arm.L/DEF-upper_arm.L.001/DEF-forearm.L/DEF-forearm.L.001/DEF-hand.L/ORG-palm.04.L/DEF-palm.04.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/Sleeve_Control.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/Sleeve_Control.L.001/SleeveA.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/Sleeve_Control.L.001/SleeveB.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/Sleeve_Control.L.001/SleeveC.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/Sleeve_Control.L.001/SleeveD.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/Sleeve_Control.L.001/SleeveE.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/Sleeve_Control.L.001/SleeveF.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/Sleeve_Control.L.001/SleeveG.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/Sleeve_Control.L.001/SleeveH.L.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/SleeveA.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/SleeveB.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/SleeveC.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/SleeveD.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/SleeveE.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/SleeveF.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/SleeveG.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.L/MCH-upper_arm_parent.L/MCH-upper_arm_ik_swing.L/upper_arm_ik.L/Sleeve_Control.L/SleeveH.L
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-shoulder.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-f_index.01.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-f_index.01.R/DEF-f_index.02.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-f_index.01.R/DEF-f_index.02.R/DEF-f_index.03.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-palm.01.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-thumb.01.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-thumb.01.R/DEF-thumb.02.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.01.R/DEF-thumb.01.R/DEF-thumb.02.R/DEF-thumb.03.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.02.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.02.R/DEF-f_middle.01.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.02.R/DEF-f_middle.01.R/DEF-f_middle.02.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.02.R/DEF-f_middle.01.R/DEF-f_middle.02.R/DEF-f_middle.03.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.02.R/DEF-palm.02.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.03.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.03.R/DEF-f_ring.01.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.03.R/DEF-f_ring.01.R/DEF-f_ring.02.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.03.R/DEF-f_ring.01.R/DEF-f_ring.02.R/DEF-f_ring.03.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.03.R/DEF-palm.03.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.04.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.04.R/DEF-f_pinky.01.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.04.R/DEF-f_pinky.01.R/DEF-f_pinky.02.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.04.R/DEF-f_pinky.01.R/DEF-f_pinky.02.R/DEF-f_pinky.03.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/DEF-upper_arm.R/DEF-upper_arm.R.001/DEF-forearm.R/DEF-forearm.R.001/DEF-hand.R/ORG-palm.04.R/DEF-palm.04.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/Sleeve_Control.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/Sleeve_Control.R.001/SleeveA.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/Sleeve_Control.R.001/SleeveB.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/Sleeve_Control.R.001/SleeveC.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/Sleeve_Control.R.001/SleeveD.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/Sleeve_Control.R.001/SleeveE.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/Sleeve_Control.R.001/SleeveF.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/Sleeve_Control.R.001/SleeveG.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/Sleeve_Control.R.001/SleeveH.R.001
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/SleeveA.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/SleeveB.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/SleeveC.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/SleeveD.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/SleeveE.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/SleeveF.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/SleeveG.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH-torso.parent/torso/MCH-spine.002/spine_fk.002/MCH-spine.003/spine_fk.003/tweak_spine.003/ORG-spine.003/ORG-shoulder.R/MCH-upper_arm_parent.R/MCH-upper_arm_ik_swing.R/upper_arm_ik.R/Sleeve_Control.R/SleeveH.R
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH_Bow_slot
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH_Bow_slot/Bow_slot
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH_Bow_slot/Bow_slot/bow rig
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH_Bow_slot/Bow_slot/bow rig/master
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH_Bow_slot/Bow_slot/bow rig/master/Bone
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH_Bow_slot/Bow_slot/bow rig/master/Bone/top_arm
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH_Bow_slot/Bow_slot/bow rig/master/handle
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH_Bow_slot/Bow_slot/bow rig/master/handle/bot_arm
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH_Bow_slot/Bow_slot/bow rig/master/handle/bot_arm/bot_piston
+    m_Weight: 1
+  - m_Path: Luna_rig/MCH_Bow_slot/Bow_slot/bow rig/master/string
+    m_Weight: 1
+  - m_Path: Luna_rig/root
+    m_Weight: 1
+  - m_Path: Luna_rig/root/DEF-spine
+    m_Weight: 1
+  - m_Path: Luna_rig/root/DEF-spine/DEF-spine.001
+    m_Weight: 1
+  - m_Path: Luna_rig/root/DEF-spine/DEF-spine.001/DEF-spine.002
+    m_Weight: 1
+  - m_Path: Luna_rig/root/DEF-spine/DEF-spine.001/DEF-spine.002/DEF-spine.003
+    m_Weight: 1
+  - m_Path: Luna_rig/root/DEF-spine/DEF-spine.001/DEF-spine.002/DEF-spine.003/DEF-spine.004
+    m_Weight: 1
+  - m_Path: Luna_rig/root/DEF-spine/DEF-spine.001/DEF-spine.002/DEF-spine.003/DEF-spine.004/DEF-spine.005
+    m_Weight: 1
+  - m_Path: Luna_rig/root/DEF-spine/DEF-spine.001/DEF-spine.002/DEF-spine.003/DEF-spine.004/DEF-spine.005/DEF-spine.006
+    m_Weight: 1
+  - m_Path: Luna_rig/root/MCH-INT-coat_skirt_control
+    m_Weight: 1
+  - m_Path: Luna_rig/root/MCH-INT-coat_skirt_control/DEF-coat_skirt_control_Master
+    m_Weight: 1
+  - m_Path: Luna_rig/root/MCH_Katana_slot
+    m_Weight: 1
+  - m_Path: Luna_rig/root/MCH_Katana_slot/Katana_slot
+    m_Weight: 0
+  - m_Path: Luna_rig/root/MCH_Katana_slot/Katana_slot/katana
+    m_Weight: 0
+  - m_Path: NurbsPath.004
+    m_Weight: 0
+  - m_Path: Plane
+    m_Weight: 0
+  - m_Path: R-pirstine
+    m_Weight: 0
+  - m_Path: riborn
+    m_Weight: 0
+  - m_Path: riborns
+    m_Weight: 0
+  - m_Path: Tail
+    m_Weight: 0
+  - m_Path: TH-Belt
+    m_Weight: 0
+  - m_Path: TH-Belt.001
+    m_Weight: 0
+  - m_Path: tongue
+    m_Weight: 0
+  - m_Path: tooth
+    m_Weight: 0
+  - m_Path: Tshirt
+    m_Weight: 0
